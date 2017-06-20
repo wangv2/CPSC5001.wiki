@@ -44,3 +44,46 @@ Variables
 
 mkdir bc1 - to create a new directory/folder
 cd - to change directory
+
+-----------------------------------------------------------------------------
+Tuesday 6/20/17
+
+Chapter 2 
+Variables
+String frequency;
+double interestRate = 0.045;
+int numberOfMonths = 12 * 30;
+   first word is a data type
+   second word is a variable, a piece of memory that stores info 
+   both words are a variable declaration 
+   message after = signs is initialization, starts the value out at this point
+   double precision floating point holds a decimal point 
+   int means integer which is a number w/o a decimal point 
+
+Comments
+   // line comment
+   /* comment */ everything in between is ignored by compiler 
+
+Console output
+   System.out --> will go to terminal window 
+   System.in
+   Java API 
+
+Println vs. print
+   println -- causes the next statement to be written on the next line
+   print -- does not move cursor to next line
+   the first characters says "I'm a special character" 
+   \n --- special character that says new line, forces cursor to go to next line
+   \t -- special tab character 
+   \\ -- writes a "\", an escape sequence 
+   \" -- to enter a double quote
+
+variables and literals 
+   human readable name for an address in memory
+   print ("blah"); -- this is a string literal 
+   print (value);
+
+The + operator 
+   two uses: addition and concatenation (adds two strings together), makes strings longer 
+
+
