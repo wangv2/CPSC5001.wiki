@@ -29,3 +29,7 @@ specific to java
 Variables 
 a place in memory
 ex: int length = 72
+
+mkdir bc1 - to create a new directory/folder
+cd - to change directory
+If you go in to change a syntax error, you must recompile it in order to execute it 
