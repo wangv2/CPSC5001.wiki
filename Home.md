@@ -82,8 +82,41 @@ variables and literals
    human readable name for an address in memory
    print ("blah"); -- this is a string literal 
    print (value);
+   do not need to put quotation around variable names 
 
 The + operator 
    two uses: addition and concatenation (adds two strings together), makes strings longer 
+   this makes code easier to for humans, doesn't matter to java 
 
+identifiers
+   programmer-defined names for class, variables and methods
+   cannot be a java keyword AKA reserved words
+   must start with a letter
+   can have _
+
+Variable names 
+   should begin with a lowercase letter, that's how you know it is a variable! 
+   (vs. an upper case letter is a class) 
+   ex: caTaxRate 
+
+primitive data types
+   8 built in types
+   byte, short, int, long, float, double, boolean, char 
+
+boolean
+  holds one of two things: true or false 
+
+characters
+   char is interpreted as a  unicode character 
+   unicode characters, has a unicode number that correspond to ALL characters 
+   ex: char letter; -- a variable named letter holds a char 
+   System.out.print(letter);
+
+Floating point data types 
+   double and int assumed 
+
+Floating point literals 
+   number = 2.35F --- says that it is actually is float and not a double 
+   literals cannot contain currency symbols or commas 
+   scientific notation, replace x10 to E 
 
