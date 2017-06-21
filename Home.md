@@ -141,3 +141,12 @@ The String class
    charAt starts counting at zero (for example, in "Hello" the "H" is char number 0).
    
 The Scanner class 
+   you need the import line and to connect it to keyboard 
+   System.in is how to let input from the keyboard (the stupid cousin) -- need to help him out with a Scanner (wheelchair)
+   Scanner(System.in) - System.in needs the Scanner class 
+   import java.util.Scanner; --(put this right under comments) 
+   Scanner keyboard = new Scanner(System.in); --(put this between variable declaration and initialization) 
+   System.out.print("What is your name? ");
+   name = keyboard.nextLine();
+   System.out.print ("How many hours did you work? ");
+   hours = keyboard.nextInt();
