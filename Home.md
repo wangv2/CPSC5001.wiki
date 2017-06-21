@@ -150,3 +150,25 @@ The Scanner class
    name = keyboard.nextLine();
    System.out.print ("How many hours did you work? ");
    hours = keyboard.nextInt();
+
+----------------------------------------------------------------------------------------------------------------------
+Week 1 Wednesday 6/21/2017
+
+If statement
+   import java.util.Scanner
+   String name;
+   Scanner terminal = new Scanner(System.in);
+   name = termial.nextLine();  <-- terminal is an reference variable because it has a . after it 
+   char initial = name.charAt(0); <-- it want the first character of the name variable
+   if(initial == 'K')  <-- NO SEMICOLON here b/c the next line is part of the statement that you want to execute if true
+      System.out.println("Your favorite color is Fuchsia"):
+
+
+  General format
+  if (boolean)
+      statement;
+
+Relational operators (>,<,<=,>=, ==, !=)
+   most boolean expressions use if statement with relational operators 
+   work mostly for numbers
+   binary operator needs two operands on each side 
