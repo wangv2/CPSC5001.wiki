@@ -120,3 +120,24 @@ Floating point literals
    literals cannot contain currency symbols or commas 
    scientific notation, replace x10 to E 
 
+Division 
+   if you divide an integer by an integer, you will get an integer
+   divide two floats to get the decimal 
+   or use the % operator to find the remainder 
+   ex: 11/3 = 3, 11%3 = 2
+
+combined assignment operators
+   x +=5 is the same thing as x = x+ 5 
+
+Constants
+   use the final keyword to keep a variable at a set number. 
+   ex: final int MONTHS_PER_YEAR = 12; --this enforces that once 12 is put in there, it does not change 
+   then you can use it in the future, ex: int numberOfMonths = MONTH_PER_YEAR *30;
+
+The String class
+   an object (with a capital letter) 
+   string methods ex: message.length(); it will solve for the length
+   ex: message.toUpperCase, message.toLowerCase, message.charAt(2);
+   charAt starts counting at zero (for example, in "Hello" the "H" is char number 0).
+   
+The Scanner class 
