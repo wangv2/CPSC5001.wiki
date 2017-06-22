@@ -161,8 +161,9 @@ If statement
    name = termial.nextLine();  <-- terminal is an reference variable because it has a . after it 
    char initial = name.charAt(0); <-- it want the first character of the name variable
    if(initial == 'K')  <-- NO SEMICOLON here b/c the next line is part of the statement that you want to execute if true
-      System.out.println("Your favorite color is Fuchsia"):
-
+      System.out.println("Your favorite color is Fuchsia")
+   NOTE: if the ; is after the if statement, there is an empty statement, put ; only after statement and don't forget 
+   curly brackets when needed 
 
   General format
   if (boolean)
@@ -172,3 +173,43 @@ Relational operators (>,<,<=,>=, ==, !=)
    most boolean expressions use if statement with relational operators 
    work mostly for numbers
    binary operator needs two operands on each side 
+
+if-else
+   if (a<b)
+     statement; 
+   else
+      statement;
+   NOTE: in this above code, if boolean is true the first statement will execute, if it is false, the second statement 
+   will execute 
+
+Nest if statement (loan example) - not the preferred style (see below) 
+   if
+      if
+      else
+   else
+      if
+      else 
+
+The above statement can be formats like this to make it easier to read: THIS IS THE PREFERRED STYLE  
+   if 
+   else if 
+   else 
+
+logical operators
+   || (means or), && (means and), ! (means not and goes before operand, "if not that") 
+   letter=='y' || letter=='Y' <-- where the || reads as "or"
+   check out truth tables for each of these 
+   you can use short-circuiting to your advantage by put the "harder question" first 
+   use parentheses if you are not sure 
+
+comparing string objects
+   usually doesn't work because string variable have different address even if their contents are the same 
+   instead do this: 
+   if(x.equals(y)) <-- USE THIS
+   a common problem!! 
+   if(x.comparedTo(y))  <-- compares two strings 
+
+System.out.printf Method
+   System.out.printf(FormatSTring, ArgList); <-- use %d for integer and %f for float points, %s for strings
+   f stands for format
+   
