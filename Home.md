@@ -212,4 +212,40 @@ comparing string objects
 System.out.printf Method
    System.out.printf(FormatSTring, ArgList); <-- use %d for integer and %f for float points, %s for strings
    f stands for format
+
+------------------------------------------------------------------------------------------------------------------------
+Week 1, Thursday 6/22/17
+
+Random random = new Random ();
+   First Random is the class name
+   second random is the variable name
+   new is asking java to create a new object
+   the last Random is an object that is created to produce random numbers in the program 
+
+number = Random.nextInt(100);
+   assigns a new random integer to number variable
+   anywhere between 1-99
+
+While statements 
+   like an if statement, expect after statements. it loops back up to while 
+   when it is false, the while loop is done 
+
+Adding a counter
+   int count = 0
+   count++;
+   System.out.print("It took" + count + "times to find" + TARGET);
+
+do-while loop
+   one or more repetitions 
+   execute the do code, then check the while condition, then do it if it is true 
+   execute's once before checking while loops
+   basically, executes once and then acts like a normal while loop
+
+while loop
+   zero or more repetitions
+   does statement over and over again until it is false 
+   makes sure statement becomes false at some point or else it will be an infinite loop
+ 
+for loop (an easier to type while loop)
+   fancy while loop
    
