@@ -222,6 +222,13 @@ Random random = new Random ();
    new is asking java to create a new object
    the last Random is an object that is created to produce random numbers in the program 
 
+More about random (do something like this for final) 
+   you get to choose range and tell user range 
+   final int RANGE_HI = 100 ; <--- use constants for high and low
+   final into RANGE_LO =1;
+   random.nextInt(); <--- i will give you a random number between these numbers, this always starts at zero, you will 
+   always have to add or subtract numbers to get your correct range, you have to add in low value! 
+
 number = Random.nextInt(100);
    assigns a new random integer to number variable
    anywhere between 1-99
