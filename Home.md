@@ -235,11 +235,12 @@ Adding a counter
    count++;
    System.out.print("It took" + count + "times to find" + TARGET);
 
-do-while loop
+do-while loop (needed in homework)
    one or more repetitions 
    execute the do code, then check the while condition, then do it if it is true 
    execute's once before checking while loops
    basically, executes once and then acts like a normal while loop
+   } while <-- use this format for the while!
 
 while loop
    zero or more repetitions
@@ -248,4 +249,48 @@ while loop
  
 for loop (an easier to type while loop)
    fancy while loop
+   for (initialization; test; update) 
+   {
+      statement;
+   }
+
+   initialization <--what number is set to at first, any statement, multiple initialization separated by commas
+   test <-- the condition
+   update <-- any statement, even an empty statement
+   note there are only two semi colons, there is NOT one after the update
+   "I'll start at this number, and go until I reach this number, and add this each round" 
+
+infinite loops
+   when if you don't change anything in the conditions
+   Don't forget brace! forgetting them is a common mistake that causes an infinite loop
+
+Running tools
+   used to add up numbers, or count a number of things 
+   similar to accumulators
+   must start at a zero 
+   if you are multiplying, then set accumulator to 1
+ 
+Sentinel Value
+   a special value that notifies the program to stop
+   ex: type in "-99" when you are done entering your sales 
+
+Nested loops
+   clock example 
+
+break statement (don't use them yet) 
+   gets out of loop or switch statement no matter what
+   it will take you out of the most closely enclosed bracket 
+   makes loop hard to break and maintain, bad form 
+ 
+continue 
+   don't do the rest of the loop and continue with the next loop please
+
+Repeating
+  create the while
+  only when that is done, then indent the while, and add a do at the front and a while at the beginning
+   then set the last while to repeating 
+   
+
+   
+   
    
