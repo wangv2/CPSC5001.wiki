@@ -222,7 +222,7 @@ Random random = new Random ();
    new is asking java to create a new object
    the last Random is an object that is created to produce random numbers in the program 
 
-More about random (do something like this for final) 
+More about random (do something like this for Project1) 
    you get to choose range and tell user range 
    final int RANGE_HI = 100 ; <--- use constants for high and low
    final into RANGE_LO =1;
