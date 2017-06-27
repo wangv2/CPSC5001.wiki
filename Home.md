@@ -296,8 +296,67 @@ Repeating
   create the while
   only when that is done, then indent the while, and add a do at the front and a while at the beginning
    then set the last while to repeating 
-   
 
-   
-   
-   
+-----------------------------------------------------------------------------------------------------------------------
+WEEK 2 
+Monday, 6/26/17
+
+throws IOException
+   whenever we have import java.io.*, you will write "throws IOException" phrase after the method header
+   just do it, will go over it more later on in boot camp
+   with more complicated java programming, exceptions possibly are thrown (things did not go the way you planned)
+   when you have "throws IOException", it means that we are accepting the issue in the method
+
+File 
+   final String SECRET = "www.blahblah.com";
+   ex: File secretFile = new File(SECRET);
+   the word after a new is called a "constructor"
+      
+.hasNext
+   if you call next something, the next things must be true
+   "this will return true if I am not at the end of a file"
+   next line will check if there is more stuff that has yet to be returned
+
+secret.close();
+
+file 
+   a series of bytes 
+   the bytes can be a sequence of char, int, etc. 
+   for our class, think of it as a stream of chars (all in order) 
+
+writing a text to a file 
+   PrintWriter class
+   PrinterWriter outputFile = new PrintWriter("StudentData.txt");
+   allows you to write data with the print and println methods 
+   1)open the file, 2) write data in file, 3) close file 
+   import it at top with: import java.io.*;
+   * means all of the class in java.io, import them all! 
+
+Exceptions 
+   put it in when you are reading or writing a file
+   throws IOException
+
+FileWriter
+   FileWriter fw = new FileWriter(filename, true);
+   the true tells the program to append more info instead of replacing it 
+
+Reading data from a file 
+   you need the File class and Scanner class to read data from a file 
+
+Detecting the end of a file
+   while(inputfile.hasNext())
+   it will return true if there is another item to read 
+
+Methods
+   aka functions or procedures 
+   void - it will go do work, but wont return anything 
+   value-returning - returns something back like a String 
+   Two parts of method declaration: header (ends with parentheses) and body (surrounded by curlies) 
+
+calling a method
+   main method is automatically called when a program starts 
+   displayMesage();  <-- general call format
+   you can call a method in a loop too
+
+
+
