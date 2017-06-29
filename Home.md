@@ -358,5 +358,16 @@ calling a method
    displayMesage();  <-- general call format
    you can call a method in a loop too
 
+Week 2, Wednesday 6/28/2017
+midterm review 
+-nested if and loops
+-expect to know what breaks do - be able to trace code with breaks in them**
+-math, boolean
+-accumulator - updating a value in loops**
+-sentinel**
+-user validation with while loop
+-repeat of a program if user
+-know how to average something (sum of all data, divided by number of data) 
+
 
 
