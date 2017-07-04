@@ -369,5 +369,47 @@ midterm review
 -repeat of a program if user
 -know how to average something (sum of all data, divided by number of data) 
 
+------------------------------------------------------------------------------------------------------------------------
+Week 3 
+Monday, 6/3/17
+
+ARRAYS
+   individual values in array are called elements
+   elements start at zero 
+   keep track of elements by indexing aka subscript 
+   scores[2] = scores sub 2 
+
+creating arrays
+   int[] numbers; --> nothing in the [] in declaration 
+   an array is an object 
+   numbers = new int[6]; --> a number ALWAYS goes in the [] after the 'new' 
+   you can combine them as: int[] numbers = new numbers[6];
+   array size, if know, is usually declared as a constant
+   you can't change the size of an array after it has been created,  
+   But you can initialize it to change it's contents 
+   numbers[0] --> is talking about a certain element in the numbers sub zero position 
+   check out the arraydemo2.java to see the basics of for loops and indexes for arrays 
+   you always have one sub than total, (because subs start at zero), if you have 3 values, you have 0-2 subs 
+   off-by-one errors, remember to have index < 100 and not index x <= 100
+
+array initialization 
+   when relatively few items need to be initialized, you can use a list to initialize 
+   int[] days = {31, 28, 31};
+   If you do this, you do not need the "new" because java will create the new list automatically 
+
+array length
+   since arrays are objects, you can use methods, such as .length
+   scores.length
+   you can use the .length method to see how large an array is 
+
+Enhanced for loop
+   simplified array processing(read only) 
+   general format - see below 
+      for (datatype elementVariable : array) 
+         statement; 
+
+
+
+
 
 
