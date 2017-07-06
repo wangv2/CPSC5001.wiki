@@ -408,8 +408,29 @@ Enhanced for loop
       for (datatype elementVariable : array) 
          statement; 
 
+-----------------------------------------------------------------------------------------------------------------------
+Wednesday - 6/5/17
 
+ARRAY PRACTICE
+Ask user how many numbers they want to enter
+howMany = kybd.nextDouble();
+double[] perfectArray = new double[50]
 
+perfectArray = new double[howMany]; - creating a new array the size which the user specified 
 
+for (int i =  0; i< perfectArray.length; i++)
+   perfectArray[i] = myArray[i]; --> copy each element of myArray to perfect Array 
 
+sum = 0; 
+for (int i = 0; i < perfectArray.length; i++;)
+   sum += perfectArray[i];
+
+average = sum/perfectArray.length;
+System.out.println("average: " +average);
+
+//print array 
+for (int i = 0; i <perfectArray.lenght; i++);
+   System.out.print(perfectArray[i] + " ");
+System.out.println(); //new line at the very end 
+ 
 
