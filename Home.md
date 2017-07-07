@@ -432,5 +432,41 @@ System.out.println("average: " +average);
 for (int i = 0; i <perfectArray.lenght; i++);
    System.out.print(perfectArray[i] + " ");
 System.out.println(); //new line at the very end 
+
+-----------------------------------------------------------------------------------------------------------------------
+Thursday 6/6/17 - Lab review and sorting
+
+Linear search (Lab8 notes(=)
+   result = linear search (a, count, target)
+
+Chutes and Ladders - P3
+   -players start off the board
+
+Sorting - SELECTION SORT
+   int temp;
+   int a = 73, b=6, c=12
+   //put them in ascending order 
+   //start with a
+   if(b<a && b<=c) 
+   {
+      //swap a and b
+      temp = a; 
+      a=b; 
+      b=temp; 
+   }
+   else if (c<a) 
+   {
+      //swap a and c
+      temp = a; 
+      a=c; 
+      c= temp; 
+   //get right value in b 
+   else if (b>c)
+   {
+      //swap b and c 
+   }
+   
+
+
  
 
