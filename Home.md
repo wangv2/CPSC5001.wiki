@@ -465,8 +465,33 @@ Sorting - SELECTION SORT
    {
       //swap b and c 
    }
-   
 
+-----------------------------------------------------------------------------------------------------------------------
+WEEK 4 - Monday 6/10/17  
+
+big Oh       doubling n takes this much time 
+---------------------------------------------
+O(n)         big O notation 
+O(n^2)       x4
+O(n)         x2 (linear search) 
+O(logn)     +1 (binary search) 
+O(1)         x1
+
+Binary search 
+   every time you do a search, you are halving the number of possible values 
+   the array MUST BE SORTED 
+
+   Notes for the the algorithm (assume sorted in increasing order) 
+      keep track of low and high 
+      find middle by taking average of low and high (use an integer to find average in case it falls on a decimal #)
+
+      1. figure out the middle element 
+      2. if target is less than middle element
+            look in first half - go back to step one with the smaller array 
+         else target is greater than middle element
+            look in second half - go back to step one with the smaller array 
+         else
+            success, return index 
+      ** make sure to terminate if not found on small range 
 
  
-
