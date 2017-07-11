@@ -494,4 +494,23 @@ Binary search
             success, return index 
       ** make sure to terminate if not found on small range 
 
+-------------------------------------------------------------------------------------------------------------------------
+WEEK 4 - Tuesday 6/11/17
+
+ternary operator for an inline if expression -->  ? :
+   (true of false condition) ? (value if condition is true) : (value if condition is false) 
+   Example: (found >1 ? "s" : "");
+
+the ArrayList Class 
+   automatically expands  the size of arrays when a new item is added and when an item is removed 
+   import java.util.ArrayList; 
+   only works with classes 
+   to access values in an array list must use methods (no more of this notation when dealing with arraylists x[0])
+   first step is to create an ArrayList to hold some values
+      ArrayList<String> nameList = new ArrayList<String>();
+         //to add names to the list
+         nameList.add("James");
+         //to display items in nameList
+         for (int index = 0; index <nameList.size(); index++);
+         --didn't catch the rest of these notes 
  
