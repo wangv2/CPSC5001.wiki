@@ -513,4 +513,7 @@ the ArrayList Class
          //to display items in nameList
          for (int index = 0; index <nameList.size(); index++);
          --didn't catch the rest of these notes 
+         //the remove method
+         nameList.remove(1) -- this takes out the name at index 1 and replaces it, and the other names change places 
+         // the .set method is used to replace an existing item 
  
